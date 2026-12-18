@@ -30,5 +30,28 @@
     "type": "git",
     "url": "https://github.com/StefanRohringer/SealGate.git"
   },
-  "homepage": "https://github.com/StefanRohringer/SealGate"
+  "homepage": "https://github.com/StefanRohringer/SealGate",
+  "files": [
+    "src/",
+    "bin/",
+    "LICENSE",
+    "NOTICE",
+    "THIRD_PARTY_NOTICES",
+    "README.md",
+    "GUIDE.md",
+    "SECURITY.md",
+    "CHANGELOG.md"
+  ],
+  "bin": {
+    "sealgate": "src/gateway.js",
+    "sealgate-keygen": "bin/keygen.js",
+    "sealgate-sign-policy": "bin/sign-policy.js",
+    "sealgate-approve": "bin/approve.js",
+    "sealgate-estop": "bin/estop.js",
+    "sealgate-verify-audit": "bin/verify-audit.js",
+    "sealgate-agent": "bin/agent.js"
+  },
+  "bugs": {
+    "url": "https://github.com/StefanRohringer/SealGate/issues"
+  }
 }

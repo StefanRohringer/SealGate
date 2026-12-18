@@ -1,5 +1,7 @@
 # SealGate
 
+[![CI](https://github.com/StefanRohringer/SealGate/actions/workflows/test.yml/badge.svg)](https://github.com/StefanRohringer/SealGate/actions/workflows/test.yml) [![Release](https://img.shields.io/github/v/release/StefanRohringer/SealGate)](https://github.com/StefanRohringer/SealGate/releases/latest) [![License](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE) [![Node](https://img.shields.io/badge/Node-%3E%3D18-339933.svg)](package.json)
+
 **A fail-closed MCP gateway for AI agents: the model proposes, a human-signed policy decides.**
 
 ```
